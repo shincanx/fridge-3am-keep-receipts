@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun entry 1. Bangun sampai build+push GitHub, JANGAN submit — lapor koordinator.
+
+BOUNTY: slug u-jackxyz72-the-fridge-texts-at-3am-9738c6be — "The Fridge Texts at 3AM", deadline 16 Des 12:00 UTC, gate entry.txt 1-160 karakter. GRATIS, GitHub-backed, pot $2. Juri: teks kulkas ke pemilik jam 3 pagi, funny+relatable, dry/needy/observant.
+
+ATURAN:
+1. Brief juri: node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/u-jackxyz72-the-fridge-texts-at-3am-9738c6be
+2. Minimal 6 draf teks kulkas 3AM, nilai: python3 ~/workspace/makefun/rank-drafts.py --bounty 'The Fridge Texts at 3AM' --drafts ... Pilih terkuat: detail konkret (isi kulkas spesifik), twist, relatable, tanpa klise, kata ketat. Final <160 kar (target <145). Format seperti teks sungguhan boleh.
+3. Kit FRESH https://make.fun/c/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/kit sebelum init. Dir unik ~/workspace/makefun/fridge-3am-e1-<rand6>/ + kit dir terpisah di luar repo.
+4. Flag execution-risk: karantina dir, rebuild nol dir+repo baru.
+5. main.py stdlib, tulis ke $MAKEFUN_OUTPUT_DIR/entry.txt. Jalanin→EDIT revisi→jalanin→commit.
+6. prompt.txt instruksi verbatim sebisanya.
+7. README 3 badge LIVE slug-prefixed: https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg , .../badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/shincanx/<repo>/rank.svg , .../reward.svg + link bounty. Tanpa shields.io.
+8. Repo publik baru shincanx/<repo>, push, About gh-flow.py about (homepage link bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun) sebelum finisher.
+9. Jangan submit / muse-usage.jsonl.
+
+LAPOR: direktori, kit dir, repo, commit SHA, judul, teks final+panjang, rank-drafts ringkas, About ok.
